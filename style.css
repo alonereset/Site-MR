@@ -1,0 +1,21 @@
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#000,#2b0050,#5500a4,#ff0099);background-size:400% 400%;animation:fundo 12s ease infinite;color:white;text-align:center;overflow-x:hidden;}
+@keyframes fundo{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+#login-screen{min-height:100vh;display:flex;justify-content:center;align-items:center;}
+.login-container{width:90%;max-width:480px;background:rgba(0,0,0,0.45);padding:30px 25px;border-radius:18px;box-shadow:0 0 25px rgba(255,0,153,0.55);}
+.login-container h1{margin-bottom:10px;}
+.login-subtitle{font-size:14px;margin-bottom:20px;opacity:.9;}
+.input-group{margin-bottom:18px;text-align:left;}
+.input-group label{font-size:15px;display:block;margin-bottom:6px;}
+.login-container input{width:100%;padding:9px 10px;border-radius:8px;border:none;outline:none;font-size:15px;box-shadow:0 0 10px rgba(255,80,200,0.4);}
+.msg-erro{color:#ff99cc;margin-top:10px;min-height:18px;}
+.hidden{display:none;}
+.tela{display:none;min-height:100vh;padding:40px 20px;box-sizing:border-box;flex-direction:column;justify-content:center;align-items:center;}
+.tela.ativa{display:flex;}
+button{padding:10px 22px;font-size:17px;border:none;border-radius:10px;cursor:pointer;background:#ff66cc;color:white;transition:0.3s;}
+button:hover{background:#ff85d6;}
+#fotoSlide{width:320px;max-width:90%;border-radius:14px;box-shadow:0 0 20px rgba(255,0,150,0.5);margin:15px 0 8px 0;}
+.botoes-final{display:flex;gap:15px;justify-content:center;margin-bottom:15px;}
+.btn-sim{background:#44ff99;color:#003322;}
+.btn-nao{background:#ff4444;}
+.btn-nao:hover{background:#ff2222;}
+.resposta-texto{min-height:24px;font-size:16px;margin-top:10px;}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Você ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login-screen">
+    <div class="login-container">
+        <h1>Antes de entrar... 💖</h1>
+        <p class="login-subtitle">Só quem vive essa história comigo sabe responder 😏</p>
+
+        <div class="input-group">
+            <label>Inicial da pessoa que me mudou 💙</label>
+            <input id="loginUser" type="text" placeholder="Ex: R">
+        </div>
+
+        <div class="input-group">
+            <label>Data do nosso início 💗 (DD/MM/AAAA)</label>
+            <input id="loginPass" type="text" placeholder="10/06/2025">
+        </div>
+
+        <button onclick="login()">Entrar</button>
+        <p id="msgErro" class="msg-erro"></p>
+    </div>
+</div>
+
+<div id="app-screen" class="hidden">
+    <audio id="musica" autoplay loop>
+        <source src="musica/musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <section class="tela ativa" id="tela1">
+        <h1>Oi, meu amor 💖</h1>
+        <p>Eu queria te lembrar, de um jeitinho diferente, o quanto você é especial pra mim.</p>
+        <button onclick="proximaTela()">Começar ✨</button>
+    </section>
+
+    <section class="tela" id="tela2">
+        <h2>Nossas lembranças 💕</h2>
+        <img id="fotoSlide" src="fotos/foto1.jpg" alt="Nossa foto">
+        <p class="legenda-foto">Cada momento com você virou uma lembrança linda. 🥹</p>
+        <button onclick="proximaTela()">Continuar ➜</button>
+    </section>
+
+    <section class="tela" id="tela3">
+        <h2>Agora, a pergunta mais importante... 💍</h2>
+        <p class="pergunta-final">
+            Você topa continuar vivendo essa história comigo,<br>
+            colecionando mais fotos, momentos e sorrisos ao meu lado? 💙
+        </p>
+        <div class="botoes-final">
+            <button class="btn-sim" onclick="respostaSim()">SIM ❤️</button>
+            <button class="btn-nao" onclick="respostaNao()">NÃO 😳</button>
+        </div>
+        <p id="respostaTexto" class="resposta-texto"></p>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
